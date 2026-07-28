@@ -1,43 +1,20 @@
-# Titanic Interactive Dashboard
+# VortexTech Data Science Internship - Week 3
 
-## Overview
+## Interactive Titanic Dashboard
 
-This project is an interactive dashboard built using Streamlit.
-
-Users can explore the Titanic dataset by applying different filters and viewing updated charts.
-
----
+This project is an interactive dashboard built using Streamlit for the Week 3 Data Science & Analytics Internship task.
 
 ## Features
 
-- Passenger Class filter
+- Interactive Passenger Class filter
+- Interactive Gender filter
 - Age Range slider
-- Survival Count chart
-- Gender Distribution chart
-- Fare Distribution chart
-- Filtered Data Table
-
----
-
-## Installation
-
-Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
-## Run the Dashboard
-
-```bash
-streamlit run dashboard.py
-```
-
-The dashboard will automatically open in your browser.
-
----
+- KPI cards
+- Survival Analysis
+- Gender Distribution
+- Fare Distribution
+- Interactive data table
+- Download filtered data as CSV
 
 ## Technologies Used
 
@@ -45,3 +22,39 @@ The dashboard will automatically open in your browser.
 - Streamlit
 - Pandas
 - Matplotlib
+
+## Project Structure
+
+```
+vortextech-datasci-week3/
+│── dashboard.py
+│── titanic.csv
+│── requirements.txt
+│── README.md
+```
+
+## Installation
+
+Install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run the Dashboard
+
+```bash
+streamlit run dashboard.py
+```
+
+The dashboard will open in your browser at:
+
+```
+http://localhost:8501
+```
+
+## Author
+
+**Diljeet Sajnani**
+
+Data Science & Analytics Internship Track
